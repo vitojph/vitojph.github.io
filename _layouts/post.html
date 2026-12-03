@@ -1,0 +1,11 @@
+---
+layout: blog
+---
+<article class="post">
+  <p class="blog-nav"><a href="{{ '/posts/' | relative_url }}">Posts</a></p>
+  <h1 class="post-title">{{ page.title | escape }}</h1>
+  <time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+  <div class="post-body">
+    {{ content }}
+  </div>
+</article>

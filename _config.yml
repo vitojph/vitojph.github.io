@@ -1,0 +1,11 @@
+# The filename slug is the article address, so a post does not set its own permalink.
+collections:
+  posts:
+    permalink: /posts/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
