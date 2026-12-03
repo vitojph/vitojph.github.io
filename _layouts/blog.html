@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | escape }} — Víctor Peinado</title>
+    <link rel="stylesheet" href="{{ '/stylesheets/terminal.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/stylesheets/blog.css' | relative_url }}">
+  </head>
+  <body>
+    <div class="terminal">
+      <div class="terminal-titlebar">
+        <div class="terminal-dots">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="terminal-title">vitojph — posts</div>
+      </div>
+      <div class="terminal-body">
+        {{ content }}
+      </div>
+    </div>
+  </body>
+</html>

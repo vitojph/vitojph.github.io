@@ -1,0 +1,20 @@
+---
+layout: blog
+title: Posts
+---
+<div class="section">
+  <div class="section-prompt">ls posts/</div>
+  <p class="blog-nav"><a href="{{ '/' | relative_url }}">Home</a></p>
+  {% if site.posts.size == 0 %}
+  <p class="blog-empty">No posts yet</p>
+  {% else %}
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url }}">{{ post.title | escape }}</a>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</div>

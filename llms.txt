@@ -29,6 +29,7 @@ His prior experience includes teaching machine learning, deep learning, and NLP 
 ## Links
 
 - [Website](https://vitojph.github.io/): Canonical personal homepage
+- [Posts](https://vitojph.github.io/posts/): Writing archive
 - [GitHub](https://github.com/vitojph): Public code and projects
 - [LinkedIn](https://www.linkedin.com/in/victorpeinado/): Professional profile
 - [X](https://x.com/vitojph): Social profile
