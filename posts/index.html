@@ -2,9 +2,9 @@
 layout: blog
 title: Posts
 ---
-<div class="section">
-  <div class="section-prompt">ls posts/</div>
-  <p class="blog-nav"><a href="{{ '/' | relative_url }}">Home</a></p>
+<section class="section" aria-labelledby="posts-heading">
+  <h1 id="posts-heading" class="section-prompt">ls posts/</h1>
+  <nav class="blog-nav" aria-label="Blog navigation"><a href="{{ '/' | relative_url }}">Home</a></nav>
   {% if site.posts.size == 0 %}
   <p class="blog-empty">No posts yet</p>
   {% else %}
@@ -17,4 +17,4 @@ title: Posts
     {% endfor %}
   </ul>
   {% endif %}
-</div>
+</section>

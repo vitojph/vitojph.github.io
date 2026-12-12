@@ -1,7 +1,5 @@
 /* === Modern Terminal Theme === */
 
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
-
 :root {
   --bg: #0d1117;
   --bg-light: #161b22;
@@ -30,6 +28,23 @@ body {
   line-height: 1.7;
   min-height: 100vh;
   padding: 2rem 1rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
 }
 
 /* Terminal window */
@@ -136,7 +151,8 @@ body {
   transition: color 0.2s;
 }
 
-.info-link:hover {
+.info-link:hover,
+.info-link:focus-visible {
   color: var(--green);
   text-shadow: 0 0 6px rgba(126, 231, 135, 0.3);
 }
@@ -148,6 +164,8 @@ body {
 
 .section-prompt {
   color: var(--green);
+  font-size: inherit;
+  font-weight: 400;
   margin-bottom: 0.75rem;
 }
 
@@ -180,7 +198,8 @@ body {
   transition: all 0.2s;
 }
 
-.section-content a:hover {
+.section-content a:hover,
+.section-content a:focus-visible {
   color: var(--green);
   border-bottom-color: var(--green);
 }
@@ -208,7 +227,8 @@ body {
   transition: all 0.2s;
 }
 
-.links-list a:hover {
+.links-list a:hover,
+.links-list a:focus-visible {
   color: var(--green);
   text-shadow: 0 0 6px rgba(126, 231, 135, 0.3);
 }
@@ -234,6 +254,12 @@ body {
 @keyframes blink {
   0%, 100% { opacity: 1; }
   50% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor {
+    animation: none;
+  }
 }
 
 /* Color palette dots */
@@ -272,6 +298,7 @@ body {
 
   .neofetch-ascii {
     font-size: 9px;
-    text-align: center;
+    text-align: left;
+    align-self: center;
   }
 }

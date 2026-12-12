@@ -2,7 +2,7 @@
 layout: blog
 ---
 <article class="post">
-  <p class="blog-nav"><a href="{{ '/posts/' | relative_url }}">Posts</a></p>
+  <nav class="blog-nav" aria-label="Blog navigation"><a href="{{ '/posts/' | relative_url }}">Posts</a></nav>
   <h1 class="post-title">{{ page.title | escape }}</h1>
   <time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
   <div class="post-body">
